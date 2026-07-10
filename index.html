@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СтройГрупп / BuildGroup</title>
+    <!-- Google Fonts: Montserrat & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+                <span class="logo-text" data-ru="СтройГрупп" data-en="BuildGroup">СтройГрупп</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="#services" data-ru="Услуги" data-en="Services">Услуги</a></li>
+                <li><a href="#projects" data-ru="Проекты" data-en="Projects">Проекты</a></li>
+                <li><a href="#about" data-ru="О нас" data-en="About">О нас</a></li>
+                <li><a href="#footer" data-ru="Контакты" data-en="Contact">Контакты</a></li>
+            </ul>
+
+            <!-- Navbar Actions -->
+            <div class="nav-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" id="lang-ru" onclick="switchLang('ru')">RU</button>
+                    <button class="lang-btn" id="lang-en" onclick="switchLang('en')">EN</button>
+                </div>
+                <a href="tel:+996000000000" class="btn btn-cta" data-ru="Позвонить" data-en="Call us">Позвонить</a>
+                <!-- Hamburger menu for mobile -->
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="hero-left">
+            <div class="hero-content">
+                <span class="hero-label" data-ru="Строительство" data-en="Construction">Строительство</span>
+                <h1 data-ru="Создаем идеальное<br>пространство для<br>вашей жизни" data-en="Creating perfect<br>spaces for your<br>comfortable life">Создаем идеальное<br>пространство для<br>вашей жизни</h1>
+                <p class="hero-desc" data-ru="Профессиональное проектирование, надежное строительство и высококачественная отделка объектов любой сложности с гарантией." data-en="Professional planning, reliable construction and high-quality finishing of projects of any complexity with guarantee.">Профессиональное проектирование, надежное строительство и высококачественная отделка объектов любой сложности с гарантией.</p>
+                
+                <!-- Mini Stats -->
+                <div class="hero-stats">
+                    <div class="stat-tile">
+                        <span class="stat-num">150+</span>
+                        <span class="stat-label" data-ru="объектов" data-en="completed">объектов</span>
+                    </div>
+                    <div class="stat-tile">
+                        <span class="stat-num">12</span>
+                        <span class="stat-label" data-ru="лет опыта" data-en="years exp">лет опыта</span>
+                    </div>
+                    <div class="stat-tile">
+                        <span class="stat-num">98%</span>
+                        <span class="stat-label" data-ru="довольных" data-en="happy clients">довольных</span>
+                    </div>
+                </div>
+
+                <a href="#footer" class="btn btn-primary" data-ru="Получить расчёт" data-en="Get a Quote">Получить расчёт</a>
+            </div>
+        </div>
+        <div class="hero-right">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200" alt="Construction site" class="hero-img">
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services-section scroll-animate">
+        <div class="container">
+            <h2 class="section-title centered" data-ru="Наши Услуги" data-en="Our Services">Наши Услуги</h2>
+            
+            <div class="services-layout">
+                <!-- 3 cards in row -->
+                <div class="services-cards">
+                    <!-- Card 1 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                                <line x1="9" y1="22" x2="9" y2="16"></line>
+                                <line x1="15" y1="22" x2="15" y2="16"></line>
+                                <line x1="9" y1="16" x2="15" y2="16"></line>
+                                <path d="M8 6h.01"></path>
+                                <path d="M16 6h.01"></path>
+                                <path d="M8 10h.01"></path>
+                                <path d="M16 10h.01"></path>
+                            </svg>
+                        </div>
+                        <h3 data-ru="Строительство под ключ" data-en="Turnkey Construction">Строительство под ключ</h3>
+                        <p data-ru="Полный цикл работ от фундамента до готового здания с жестким соблюдением всех сроков." data-en="Full cycle of works from foundations to complete buildings with strict deadline adherence.">Полный цикл работ от фундамента до готового здания с жестким соблюдением всех сроков.</p>
+                        <a href="#footer" class="service-link"><span data-ru="Подробнее" data-en="Learn more">Подробнее</span> &rarr;</a>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                            </svg>
+                        </div>
+                        <h3 data-ru="Ремонт и отделка" data-en="Renovation">Ремонт и отделка</h3>
+                        <p data-ru="Качественная отделка и современный ремонт помещений с использованием передовых материалов." data-en="Quality finishing and modern renovation of spaces using advanced materials and techniques.">Качественная отделка и современный ремонт помещений с использованием передовых материалов.</p>
+                        <a href="#footer" class="service-link"><span data-ru="Подробнее" data-en="Learn more">Подробнее</span> &rarr;</a>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                        </div>
+                        <h3 data-ru="Проектирование" data-en="Design & Planning">Проектирование</h3>
+                        <p data-ru="Создание точных архитектурных и инженерных проектов, планировочных решений любой сложности." data-en="Creating precise architectural and engineering projects, spatial layouts of any complexity.">Создание точных архитектурных и инженерных проектов, планировочных решений любой сложности.</p>
+                        <a href="#footer" class="service-link"><span data-ru="Подробнее" data-en="Learn more">Подробнее</span> &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Dark Info Card -->
+                <div class="why-us-card">
+                    <h3 data-ru="Почему мы?" data-en="Why us?">Почему мы?</h3>
+                    <ul class="why-us-list">
+                        <li>
+                            <span class="bullet"></span>
+                            <span data-ru="Индивидуальный подход к проекту" data-en="Personalized approach to projects">Индивидуальный подход к проекту</span>
+                        </li>
+                        <li>
+                            <span class="bullet"></span>
+                            <span data-ru="Соблюдение жестких стандартов" data-en="Strict adherence to standards">Соблюдение жестких стандартов</span>
+                        </li>
+                        <li>
+                            <span class="bullet"></span>
+                            <span data-ru="Фиксированная честная смета" data-en="Fixed and transparent budget">Фиксированная честная смета</span>
+                        </li>
+                        <li>
+                            <span class="bullet"></span>
+                            <span data-ru="Квалифицированные специалисты" data-en="Highly qualified professionals">Квалифицированные специалисты</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects-section scroll-animate">
+        <div class="container">
+            <div class="projects-header">
+                <div class="projects-header-left">
+                    <h2 class="section-title" data-ru="Наши Проекты" data-en="Our Projects">Наши Проекты</h2>
+                    <p class="section-subtitle" data-ru="Реализованные нами объекты с гарантией качества и долговечности" data-en="Our completed structures built with quality and durability guarantee">Реализованные нами объекты с гарантией качества и долговечности</p>
+                </div>
+            </div>
+
+            <!-- 2x2 Grid -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Modern Residence" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type" data-ru="Жилой дом" data-en="Residential">Жилой дом</span>
+                        <h4 data-ru="Современная резиденция" data-en="Modern Residence">Современная резиденция</h4>
+                        <span class="project-year">2025</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600" alt="Eco Office Center" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type" data-ru="Коммерция" data-en="Commercial">Коммерция</span>
+                        <h4 data-ru="Эко Офисный Центр" data-en="Eco Office Center">Эко Офисный Центр</h4>
+                        <span class="project-year">2024</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=600" alt="Industrial Loft" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type" data-ru="Реновация" data-en="Renovation">Реновация</span>
+                        <h4 data-ru="Индустриальный Лофт" data-en="Industrial Loft">Индустриальный Лофт</h4>
+                        <span class="project-year">2024</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Premium Villa" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type" data-ru="Вилла" data-en="Villa">Вилла</span>
+                        <h4 data-ru="Премиальная Вилла" data-en="Premium Villa">Премиальная Вилла</h4>
+                        <span class="project-year">2023</span>
+                    </div>
+                </div>
+
+                <!-- Project 5 (Hidden) -->
+                <div class="project-card hidden-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=800" alt="Logistic Hub" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type" data-ru="Промышленное" data-en="Industrial">Промышленное</span>
+                        <h4 data-ru="Логистический хаб" data-en="Logistic Hub">Логистический хаб</h4>
+                        <span class="project-year">2023</span>
+                    </div>
+                </div>
+
+                <!-- Project 6 (Hidden) -->
+                <div class="project-card hidden-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800" alt="Sky Towers" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type" data-ru="Жилое" data-en="Residential">Жилое</span>
+                        <h4 data-ru="Скай Тауэрс" data-en="Sky Towers">Скай Тауэрс</h4>
+                        <span class="project-year">2022</span>
+                    </div>
+                </div>
+
+                <!-- Project 7 (Hidden) -->
+                <div class="project-card hidden-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800" alt="Grand Plaza" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type" data-ru="Коммерческое" data-en="Commercial">Коммерческое</span>
+                        <h4 data-ru="Гранд Плаза" data-en="Grand Plaza">Гранд Плаза</h4>
+                        <span class="project-year">2022</span>
+                    </div>
+                </div>
+
+                <!-- Project 8 (Hidden) -->
+                <div class="project-card hidden-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800" alt="Heritage Loft" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type" data-ru="Ремонт" data-en="Renovation">Ремонт</span>
+                        <h4 data-ru="Херитэдж Лофт" data-en="Heritage Loft">Херитэдж Лофт</h4>
+                        <span class="project-year">2021</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-cta">
+                <button class="expand-btn" id="expandBtn" onclick="toggleProjects()">
+                    <span data-ru="Показать все проекты" data-en="Show All Projects">Показать все проекты</span>
+                    <svg class="expand-arrow" id="expandArrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="about-section scroll-animate">
+        <div class="container">
+            <div class="about-layout">
+                <!-- Left: Team Photo -->
+                <div class="about-left">
+                    <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=800" alt="Construction team" class="about-img">
+                </div>
+                <!-- Right: Content -->
+                <div class="about-right">
+                    <h2 class="section-title" data-ru="О Нашей Компании" data-en="About Our Company">О Нашей Компании</h2>
+                    <p class="about-desc" data-ru="Строительная компания СтройГрупп объединяет лучших архитекторов, инженеров и мастеров своего дела. За 12 лет на рынке мы зарекомендовали себя как надежный партнер в реализации самых смелых архитектурных замыслов." data-en="BuildGroup construction company brings together the finest architects, engineers, and craftsmen. Over 12 years in the market, we have established ourselves as a reliable partner in realizing the most ambitious architectural designs.">Строительная компания СтройГрупп объединяет лучших архитекторов, инженеров и мастеров своего дела. За 12 лет на рынке мы зарекомендовали себя как надежный партнер в реализации самых смелых архитектурных замыслов.</p>
+                    
+                    <ul class="achievements-list">
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span data-ru="Собственный парк современной строительной техники" data-en="Our own fleet of advanced construction machinery">Собственный парк современной строительной техники</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span data-ru="Прямые поставки сертифицированных материалов" data-en="Direct supplies of certified quality materials">Прямые поставки сертифицированных материалов</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span data-ru="Строгий контроль качества на каждом этапе" data-en="Strict quality control at every phase of construction">Строгий контроль качества на каждом этапе</span>
+                        </li>
+                    </ul>
+
+                    <a href="#footer" class="btn btn-primary" data-ru="Связаться с нами" data-en="Contact us">Связаться с нами</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <!-- Info Column -->
+                <div class="footer-col info-col">
+                    <a href="#" class="logo footer-logo">
+                        <svg class="logo-icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                        <span class="logo-text" data-ru="СтройГрупп" data-en="BuildGroup">СтройГрупп</span>
+                    </a>
+                    <p class="footer-desc" data-ru="Строим надежное будущее, сохраняя безупречные стандарты качества и минималистичной эстетики." data-en="Building a secure future, preserving high quality standards and minimalist aesthetic.">Строим надежное будущее, сохраняя безупречные стандарты качества и минималистичной эстетики.</p>
+                </div>
+
+                <!-- Column 1: Services -->
+                <div class="footer-col">
+                    <h5 data-ru="Услуги" data-en="Services">Услуги</h5>
+                    <ul>
+                        <li><a href="#services" data-ru="Строительство" data-en="Construction">Строительство</a></li>
+                        <li><a href="#services" data-ru="Ремонт и отделка" data-en="Renovation">Ремонт и отделка</a></li>
+                        <li><a href="#services" data-ru="Проектирование" data-en="Design & Planning">Проектирование</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: Company -->
+                <div class="footer-col">
+                    <h5 data-ru="Компания" data-en="Company">Компания</h5>
+                    <ul>
+                        <li><a href="#about" data-ru="О нас" data-en="About Us">О нас</a></li>
+                        <li><a href="#projects" data-ru="Наши проекты" data-en="Our Projects">Наши проекты</a></li>
+                        <li><a href="#footer" data-ru="Вакансии" data-en="Careers">Вакансии</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contacts -->
+                <div class="footer-col">
+                    <h5 data-ru="Контакты" data-en="Contacts">Контакты</h5>
+                    <ul class="contact-info">
+                        <li>
+                            <span data-ru="Адрес: ул. Строителей, 25" data-en="Address: 25 Builders St">Адрес: ул. Строителей, 25</span>
+                        </li>
+                        <li>
+                            <a href="tel:+996000000000">+996 (000) 000=000</a>
+                        </li>
+                        <li>
+                            <a href="mailto:info@buildgroup.ru">info@buildgroup.ru</a>
+                        </li>
+                        <!-- Removed location image as requested -->
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 BuildGroup / СтройГрупп. <span data-ru="Все права защищены." data-en="All rights reserved.">Все права защищены.</span></p>
+                <div class="social-links">
+                    <a href="#" aria-label="Telegram" class="social-link">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="VK" class="social-link">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
